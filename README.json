@@ -16,10 +16,10 @@
             "language": "Python",
             "license": null,
             "last_commit": "2026-11-16T14:22:50Z",
-            "open_issues": 1598,
+            "open_issues": 1602,
             "owner": "anthropics",
             "repo": "skills",
-            "stars": 202315,
+            "stars": 202926,
             "topics": [
               "agent-skills"
             ]
@@ -38,11 +38,11 @@
             "id": 1134543109,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T05:06:11Z",
-            "open_issues": 820,
+            "last_commit": "2026-12-01T06:25:27Z",
+            "open_issues": 812,
             "owner": "vercel-labs",
             "repo": "skills",
-            "stars": 41393,
+            "stars": 41530,
             "topics": []
           },
           "first_seen": "2026-08-29T00:48:51.827Z"
@@ -147,7 +147,7 @@
             "open_issues": 1,
             "owner": "huangserva",
             "repo": "servasyy_skills",
-            "stars": 185,
+            "stars": 187,
             "topics": []
           },
           "first_seen": "2026-08-29T00:48:51.827Z"
@@ -168,7 +168,7 @@
             "open_issues": 0,
             "owner": "donghuixin",
             "repo": "AI-Vibe-Writing-Skills",
-            "stars": 502,
+            "stars": 503,
             "topics": []
           },
           "first_seen": "2026-08-29T00:48:51.827Z"
@@ -210,7 +210,7 @@
             "open_issues": 4,
             "owner": "blacktwist",
             "repo": "social-media-skills",
-            "stars": 690,
+            "stars": 694,
             "topics": [
               "ai-agents",
               "ai-writing",
@@ -264,11 +264,11 @@
             "id": 40081991,
             "language": "HTML",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-29T13:43:39Z",
+            "last_commit": "2026-11-30T16:51:30Z",
             "open_issues": 342,
             "owner": "digoal",
             "repo": "blog",
-            "stars": 8615,
+            "stars": 8616,
             "topics": [
               "database",
               "enterprisedb",
@@ -320,10 +320,10 @@
             "language": "Python",
             "license": null,
             "last_commit": "2026-11-16T14:22:50Z",
-            "open_issues": 1598,
+            "open_issues": 1602,
             "owner": "anthropics",
             "repo": "skills",
-            "stars": 202315,
+            "stars": 202926,
             "topics": [
               "agent-skills"
             ]
@@ -368,11 +368,11 @@
             "id": 1135847870,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T18:14:42Z",
-            "open_issues": 25,
+            "last_commit": "2026-12-01T01:46:15Z",
+            "open_issues": 27,
             "owner": "google-labs-code",
             "repo": "stitch-skills",
-            "stars": 14258,
+            "stars": 14992,
             "topics": []
           },
           "first_seen": "2026-08-29T00:48:51.827Z"
@@ -389,11 +389,11 @@
             "id": 1013480284,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-29T19:49:53Z",
-            "open_issues": 605,
+            "last_commit": "2026-12-01T05:18:43Z",
+            "open_issues": 611,
             "owner": "davila7",
             "repo": "claude-code-templates",
-            "stars": 34286,
+            "stars": 34572,
             "topics": [
               "agent-skills",
               "ai-agents",
@@ -422,10 +422,10 @@
             "language": "Python",
             "license": null,
             "last_commit": "2026-11-16T14:22:50Z",
-            "open_issues": 1598,
+            "open_issues": 1602,
             "owner": "anthropics",
             "repo": "skills",
-            "stars": 202315,
+            "stars": 202926,
             "topics": [
               "agent-skills"
             ]
@@ -445,10 +445,10 @@
             "language": "Python",
             "license": null,
             "last_commit": "2026-11-16T14:22:50Z",
-            "open_issues": 1598,
+            "open_issues": 1602,
             "owner": "anthropics",
             "repo": "skills",
-            "stars": 202315,
+            "stars": 202926,
             "topics": [
               "agent-skills"
             ]
@@ -468,10 +468,10 @@
             "language": "Python",
             "license": null,
             "last_commit": "2026-11-16T14:22:50Z",
-            "open_issues": 1598,
+            "open_issues": 1602,
             "owner": "anthropics",
             "repo": "skills",
-            "stars": 202315,
+            "stars": 202926,
             "topics": [
               "agent-skills"
             ]
@@ -491,10 +491,10 @@
             "language": "Python",
             "license": null,
             "last_commit": "2026-11-16T14:22:50Z",
-            "open_issues": 1598,
+            "open_issues": 1602,
             "owner": "anthropics",
             "repo": "skills",
-            "stars": 202315,
+            "stars": 202926,
             "topics": [
               "agent-skills"
             ]
@@ -514,10 +514,10 @@
             "language": "Python",
             "license": null,
             "last_commit": "2026-11-16T14:22:50Z",
-            "open_issues": 1598,
+            "open_issues": 1602,
             "owner": "anthropics",
             "repo": "skills",
-            "stars": 202315,
+            "stars": 202926,
             "topics": [
               "agent-skills"
             ]
@@ -561,7 +561,7 @@
             "open_issues": 3,
             "owner": "Shanyin-ai",
             "repo": "shanyin-screenwriting-master",
-            "stars": 1554,
+            "stars": 1560,
             "topics": [
               "ai-agent",
               "claude-ai",
@@ -584,11 +584,11 @@
             "id": 1136590548,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-23T04:55:48Z",
-            "open_issues": 247,
+            "last_commit": "2026-11-30T04:56:54Z",
+            "open_issues": 254,
             "owner": "affaan-m",
             "repo": "ECC",
-            "stars": 312965,
+            "stars": 313885,
             "topics": [
               "ai-agents",
               "anthropic",
@@ -607,7 +607,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T22:57:11.539Z",
+    "last_updated": "2026-12-01T07:27:04.825Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated, verified Agent Skills powered by ModelStudio.",
@@ -615,11 +615,11 @@
       "id": 1246690056,
       "language": "Python",
       "license": "Apache-2.0",
-      "last_commit": "2026-11-29T20:38:17Z",
+      "last_commit": "2026-11-30T20:34:19Z",
       "open_issues": 4,
       "owner": "modelstudioai",
       "repo": "skills",
-      "stars": 60,
+      "stars": 61,
       "topics": [
         "ai-agent",
         "ai-skills",
@@ -635,7 +635,7 @@
         "skill-marketplace"
       ]
     },
-    "original_repository_sha": "49fbd27cd975b9dc7f393f34e3fcc7c738957072",
+    "original_repository_sha": "a0ad15b1b42eab0210fc924e6d8317cb9d186aff",
     "enhanced_repository": "enhansome/enhansome-skills",
     "enhanced_repository_description": null,
     "title": "Awesome skills with stars"
